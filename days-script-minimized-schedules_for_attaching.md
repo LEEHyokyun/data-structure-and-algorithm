@@ -290,3 +290,14 @@
 | **수요일** | Lv.2 | **72411 메뉴 리뉴얼** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/72411) | DFS + 백트래킹 + 조합 생성 / HashMap 빈도수 관리 및 중복 제거 |
 | **목요일** | Lv.3 | **43238 입국심사** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/43238) | 이분탐색 / Parametric Search / 결정 문제 변환 및 경계값 처리 |
 | **금요일** | Lv.3 | **42861 섬 연결하기** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/42861) | Greedy + 크루스칼(MST) / Union-Find / 사이클 판별 및 최소 비용 선택 |
+
+
+## WEEK 41.
+
+| 요일 | 난이도 | 문제 1 |
+|---|---|---|
+| **월요일** | Lv.2 | **138476 귤 고르기** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/138476) |
+| **화요일** | Lv.2 | **176962 과제 진행하기** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/176962) |
+| **수요일** | Lv.2 | **92342 양궁대회 (복습)** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/92342) |
+| **목요일** | Lv.3 | **86053 금과 은 운반하기** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/86053) |
+| **금요일** | Lv.3 | **43163 단어 변환** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/43163) |
