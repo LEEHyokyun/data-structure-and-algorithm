@@ -300,4 +300,14 @@
 | **화요일** | Lv.2 | **176962 과제 진행하기** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/176962) |
 | **수요일** | Lv.2 | **92342 양궁대회 (복습)** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/92342) |
 | **목요일** | Lv.3 | **86053 금과 은 운반하기** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/86053) |
-| **금요일** | Lv.3 | **43163 단어 변환** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/43163) |
+| **금요일** | Lv.3 | **43163 단어 변환** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/43163) <br/>|
+
+# WEEK 42. 
+
+| 요일 | 난이도 | 문제 | 오늘의 포인트 |
+|---|---|---|---|
+| 월요일 | Lv.3 | [42884 단속카메라](https://school.programmers.co.kr/learn/courses/30/lessons/42884) | **Greedy** / 정렬 기반 최적 선택 |
+| 화요일 | Lv.3 | [67259 경주로 건설](https://school.programmers.co.kr/learn/courses/30/lessons/67259) | **Dijkstra 변형 / BFS** / 방향별 비용 관리, PriorityQueue |
+| 수요일 | Lv.2 | [131704 택배상자](https://school.programmers.co.kr/learn/courses/30/lessons/131704) | **Simulation** / Stack + Queue 상태 전이 |
+| 목요일 | Lv.3 | [64064 불량 사용자](https://school.programmers.co.kr/learn/courses/30/lessons/64064) | **DFS + Backtracking** / 완전 탐색, 중복 조합 제거 |
+| 금요일 | Lv.3 | [43238 입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238) | **Binary Search** / Parametric Search, Lower Bound |
