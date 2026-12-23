@@ -311,3 +311,10 @@
 | 수요일 | Lv.2 | [131704 택배상자](https://school.programmers.co.kr/learn/courses/30/lessons/131704) | **Simulation** / Stack + Queue 상태 전이 |
 | 목요일 | Lv.3 | [64064 불량 사용자](https://school.programmers.co.kr/learn/courses/30/lessons/64064) | **DFS + Backtracking** / 완전 탐색, 중복 조합 제거 |
 | 금요일 | Lv.3 | [43238 입국심사](https://school.programmers.co.kr/learn/courses/30/lessons/43238) | **Binary Search** / Parametric Search, Lower Bound |
+
+## WEEK 43.
+
+| 요일 | 난이도 | 문제 1 | 문제 2 | 오늘의 포인트 |
+|---|---|---|---|---|
+| **목요일 (12/24)** | Lv.2~Lv.3 | **155651 호텔 대실** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/155651) | **12979 기지국 설치** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/12979) | **String API + Parsing + Greedy / 시간 문자열 변환, 구간 정렬 및 빈 구간에 대한 최적 배치 능력 강화** |
+| **금요일 (12/25)** | Lv.3 | **72414 광고 삽입** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/72414) | **49191 순위 (복습)** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/49191) | **시간 기반 시뮬레이션 + 누적합 + 플로이드 워셜 / 구간 누적합을 통한 최적 시간 탐색 및 3중 반복문 기반 관계 추론 복습** |
