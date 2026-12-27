@@ -318,3 +318,13 @@
 |---|---|---|---|---|
 | **목요일 (12/24)** | Lv.2~Lv.3 | **155651 호텔 대실** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/155651) | **12979 기지국 설치** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/12979) | **String API + Parsing + Greedy / 시간 문자열 변환, 구간 정렬 및 빈 구간에 대한 최적 배치 능력 강화** |
 | **금요일 (12/25)** | Lv.3 | **72414 광고 삽입** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/72414) | **49191 순위 (복습)** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/49191) | **시간 기반 시뮬레이션 + 누적합 + 플로이드 워셜 / 구간 누적합을 통한 최적 시간 탐색 및 3중 반복문 기반 관계 추론 복습** |
+
+## WEEK 44.
+
+| 요일 | 난이도 | 문제 1 |
+|---|---|---|
+| **월요일** | Lv.2 | **154540 무인도 여행** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/154540) |
+| **화요일** | Lv.2 | **17679 프렌즈4블록** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/17679) |
+| **수요일** | Lv.3 | **60061 기둥과 보 설치** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/60061) |
+| **목요일** | Lv.2 | **150369 택배 배달과 수거하기** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/150369) |
+| **금요일** | Lv.3 | **86053 금과 은 운반하기** — [프로그래머스 문제](https://school.programmers.co.kr/learn/courses/30/lessons/86053) |
